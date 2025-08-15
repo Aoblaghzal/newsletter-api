@@ -1,6 +1,6 @@
 import { Resend } from 'resend';
 
-const resend = new Resend(process.env.RESEND_API_KEY);
+const resend = new Resend(process.env.RESEND_API_KEY || 're_D1fTtNvC_AdMCe8rqCNxvY2r7LVjzzHUV');
 
 export default async function handler(req, res) {
   // Configuration CORS pour permettre les requêtes depuis Blogger
